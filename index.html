@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stick & Season | Make Every Season Stick</title>
+<meta name="description" content="Discover cute seasonal stickers for Christmas, Halloween, Easter and Valentine's Day.">
+<style>
+:root{
+ --pink:#f7dce6;--pink2:#fbeaf0;--hot:#e85e83;--cream:#fff8ef;
+ --green:#174b43;--sage:#c7d6ad;--purple:#d9c1e8;--yellow:#f6dfa1;
+ --ink:#382d43;--muted:#756777;--line:#efd0dc;--white:#fff;
+}
+*{box-sizing:border-box} html{scroll-behavior:smooth}
+body{margin:0;background:#fff9f7;color:var(--ink);font-family:Nunito,"Trebuchet MS",Arial,sans-serif}
+a{color:inherit;text-decoration:none} button{font:inherit;cursor:pointer}
+.wrap{max-width:1200px;margin:auto;padding:0 24px}
+header{position:sticky;top:0;z-index:20;background:rgba(255,244,247,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{min-height:88px;display:flex;align-items:center;justify-content:space-between;gap:22px}
+.logo{display:flex;align-items:center;gap:8px;color:var(--green);font-weight:1000;font-size:27px;line-height:.82;letter-spacing:-1.5px;position:relative}
+.logo .amp{color:var(--hot)}.logo .rainbow{font-size:25px;position:absolute;top:-21px;left:30px;transform:rotate(-8deg)}
+.logo small{display:block;font-size:9px;letter-spacing:1.5px;margin-top:6px;color:var(--ink);text-align:center}
+nav{display:flex;gap:26px;align-items:center;font-size:14px;font-weight:800}
+nav a{padding:10px 13px;border-radius:22px}nav a.active,nav a:hover{background:#f5c8d7}
+.actions{display:flex;gap:15px;align-items:center;font-size:21px}.cart{position:relative}.count{position:absolute;right:-9px;top:-9px;background:var(--hot);color:white;border-radius:50%;font-size:10px;padding:3px 6px}
+.menu{display:none;border:0;background:none;font-size:25px}
+.hero{margin:22px auto 18px;border:1px solid var(--line);border-radius:28px;overflow:hidden;min-height:360px;position:relative;background:linear-gradient(165deg,#fff7f0 0%,#fff1f3 58%,#f9dce7 100%)}
+.hero:before,.hero:after{content:"";position:absolute;left:-5%;width:110%;height:75px;background:#f5c9d9;opacity:.55;border-radius:50%;transform:rotate(-3deg)}
+.hero:before{top:-48px}.hero:after{bottom:-53px;background:#f2bfd2}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:20px;padding:55px 6%}
+.eyebrow{color:var(--hot);font-weight:900;letter-spacing:2px;text-transform:uppercase;font-size:12px}
+h1{font-size:clamp(42px,6vw,68px);line-height:.98;letter-spacing:-2px;color:var(--green);margin:12px 0}
+h1 span{color:var(--hot)}.lead{font-size:19px;line-height:1.5;max-width:470px}
+.btn{display:inline-block;border:0;border-radius:28px;background:var(--hot);color:white;padding:13px 25px;font-weight:900;box-shadow:0 5px 0 #d84f75;margin-top:12px}
+.btn:hover{transform:translateY(-1px);filter:saturate(1.1)}
+.hero-art{min-height:250px;display:flex;align-items:center;justify-content:center;position:relative}
+.sticker{display:inline-flex;align-items:center;justify-content:center;border:5px solid white;border-radius:28px;filter:drop-shadow(0 5px 2px #b78da044);background:#fff7ee}
+.hero-art .big{font-size:92px;width:150px;height:150px;transform:rotate(-8deg);position:absolute}
+.hero-art .tree{left:7%;top:20px;background:#dce8cf}.hero-art .pumpkin{right:9%;top:4px;background:#f8d5bb;transform:rotate(8deg)}
+.hero-art .egg{left:28%;bottom:5px;background:#e7d8f0;transform:rotate(9deg)}.hero-art .heart{right:1%;bottom:0;background:#f8d6e2;transform:rotate(10deg)}
+.spark{position:absolute;color:#f4b94f;font-size:30px}.s1{top:0;left:40%}.s2{bottom:10px;left:4%}.s3{right:0;top:45%}
+.benefits{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin:20px 0 48px}
+.benefit{background:#fbeaf0;border-radius:22px;padding:18px 12px;text-align:center;font-weight:800;font-size:14px}
+.benefit b{display:block;font-size:27px;margin-bottom:6px;color:var(--green)}
+.section{padding:30px 0 48px}.section-title{text-align:center;margin-bottom:24px}
+.section-title h2{font-size:32px;color:var(--green);margin:0 0 8px}.section-title p{margin:0;color:var(--muted)}
+.collections{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.collection{border-radius:24px;padding:22px 18px;min-height:220px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;position:relative}
+.collection .art{font-size:70px;text-align:center;filter:drop-shadow(0 5px 1px #80608022)}
+.collection h3{margin:8px 0 2px;font-size:21px;color:var(--green)}.collection p{margin:0;font-size:13px}
+.collection .mini{align-self:flex-start;border-radius:20px;padding:8px 15px;background:#ffffffbb;font-size:12px;font-weight:900;margin-top:12px}
+.christmas{background:#e4edda}.halloween{background:#eadcf2}.easter{background:#fff0c9}.valentine{background:#f8dce6}
+.promo{margin:5px 0 30px;border-radius:26px;padding:35px 20px;text-align:center;background:repeating-linear-gradient(45deg,#f8dce7 0 18px,#fceaf0 18px 36px);border:1px solid var(--line)}
+.promo h2{font-size:34px;color:var(--green);margin:0}.promo p{margin:8px 0 0}
+.page-head{text-align:center;padding:35px 10px 20px}.page-head h1{font-size:42px;margin:5px;color:var(--green)}.page-head p{color:var(--muted)}
+.shop-layout{display:grid;grid-template-columns:190px 1fr;gap:24px}
+.sidebar{background:#fbeaf0;border-radius:20px;padding:20px;height:max-content}.sidebar h3{margin-top:0;color:var(--green)}.filter{display:block;border:0;background:none;padding:9px 0;color:var(--ink);text-align:left;width:100%;font-weight:700}.filter:hover{color:var(--hot)}
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.product{background:#fff;border:1px solid var(--line);border-radius:20px;padding:12px;text-align:center;box-shadow:0 4px 15px #7c4b5b0a}
+.product-art{height:170px;border-radius:15px;display:flex;align-items:center;justify-content:center;gap:7px;flex-wrap:wrap;padding:15px;font-size:36px;background:#fff4ef}
+.product:nth-child(4n+2) .product-art{background:#f5eafa}.product:nth-child(4n+3) .product-art{background:#fff2d3}.product:nth-child(4n+4) .product-art{background:#fce8ef}
+.product h3{font-size:15px;margin:12px 0 5px}.price{font-weight:900;color:var(--green)}
+.product .btn{font-size:12px;padding:9px 17px;margin-top:9px;box-shadow:none}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center;background:#fff5f1;border-radius:25px;padding:28px}
+.about-copy{line-height:1.8}.about-photo{min-height:300px;border-radius:20px;background:linear-gradient(135deg,#f9dce7,#fff3e6);display:flex;justify-content:center;align-items:center;font-size:75px;gap:12px;flex-wrap:wrap;padding:25px}
+.mission{margin-top:20px;background:#fbe5ed;border-radius:22px;text-align:center;padding:25px}
+.table-wrap{overflow-x:auto;border-radius:18px;border:1px solid var(--line);background:#fff}
+table{border-collapse:collapse;width:100%;min-width:560px}th{background:#f4cbd9;color:var(--green);text-align:left}th,td{padding:16px;border-bottom:1px solid #f1dce3}tr:last-child td{border:0}
+.delivery-icons{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:20px}
+.delivery-icons div{background:#fbeaf0;border-radius:20px;text-align:center;padding:20px;font-weight:800}.delivery-icons b{display:block;font-size:28px}
+.contact-grid{display:grid;grid-template-columns:1.1fr .8fr 1.1fr;gap:16px}
+.panel{background:#fbeaf0;border-radius:22px;padding:20px;min-width:0}.panel h3{color:var(--green);margin-top:0}
+input,textarea{width:100%;border:1px solid #edcbd8;border-radius:10px;padding:12px;margin:6px 0;background:#fff;font:inherit}textarea{min-height:110px;resize:vertical}
+.map{width:100%;height:260px;border:0;border-radius:14px}
+footer{margin-top:40px;background:linear-gradient(110deg,#f8dce7,#efdef2);padding:35px 0 20px}
+.footer-main{display:grid;grid-template-columns:1fr 1.4fr 1fr;gap:25px;align-items:center}
+.footer-logo{font-size:27px;font-weight:1000;color:var(--green);line-height:.9}
+.subscribe{display:flex;gap:8px}.subscribe input{margin:0}.subscribe button{margin:0;white-space:nowrap}
+.footer-links{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;font-size:13px;font-weight:800;margin:25px 0 10px}
+.copy{text-align:center;font-size:12px;color:#766879}
+.notice{position:fixed;bottom:18px;right:18px;background:var(--green);color:#fff;padding:13px 18px;border-radius:14px;display:none;z-index:40}
+@media(max-width:850px){nav{gap:4px}nav a{padding:8px;font-size:12px}.collections{grid-template-columns:repeat(2,1fr)}.products{grid-template-columns:repeat(2,1fr)}.contact-grid{grid-template-columns:1fr 1fr}.contact-grid .map-panel{grid-column:1/-1}}
+@media(max-width:620px){.wrap{padding:0 15px}.nav{min-height:72px}.menu{display:block}nav{display:none;position:absolute;top:72px;left:0;right:0;background:#fff4f7;padding:15px;flex-direction:column;align-items:stretch;border-bottom:1px solid var(--line)}nav.open{display:flex}nav a{text-align:center}.actions{gap:10px}.logo{font-size:22px}.hero-inner{grid-template-columns:1fr;padding:42px 22px 30px;text-align:center}.lead{margin:auto}.hero-art{min-height:220px}.hero-art .big{font-size:65px;width:110px;height:110px}.benefits{grid-template-columns:repeat(2,1fr);margin-bottom:25px}.collections{gap:10px}.collection{padding:15px;min-height:190px}.collection .art{font-size:53px}.shop-layout{grid-template-columns:1fr}.sidebar{display:flex;gap:12px;flex-wrap:wrap}.sidebar h3{width:100%;margin-bottom:0}.filter{width:auto}.products{gap:10px}.product-art{height:135px;font-size:27px}.about-grid{grid-template-columns:1fr;padding:18px}.delivery-icons{grid-template-columns:1fr}.contact-grid{grid-template-columns:1fr}.contact-grid .map-panel{grid-column:auto}.footer-main{grid-template-columns:1fr;text-align:center}.subscribe{max-width:450px;margin:auto}.page-head h1{font-size:34px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap nav">
+  <a class="logo" href="#home" aria-label="Stick and Season home"><span class="rainbow">🌈</span><span>Stick <span class="amp">&</span><br>Season<small>MAKE EVERY SEASON SPECIAL</small></span><span>⭐</span></a>
+  <button class="menu" id="menu" aria-label="Open navigation">☰</button>
+  <nav id="nav">
+   <a class="active" href="#home">Home</a><a href="#shop">Shop</a><a href="#collections">Collections</a><a href="#about">About Us</a><a href="#delivery">Delivery</a><a href="#contact">Contact</a>
+  </nav>
+  <div class="actions"><span aria-label="Search">⌕</span><span aria-label="Account">♙</span><a class="cart" href="#shop" aria-label="Shopping bag">♧<span class="count" id="cartCount">0</span></a></div>
+ </div>
+</header>
+
+<main class="wrap">
+<section id="home">
+ <div class="hero"><div class="hero-inner">
+  <div><div class="eyebrow">A little joy for every occasion</div><h1>Make Every<br>Season <span>Stick!</span></h1><p class="lead">Discover cute seasonal stickers to make every moment special.</p><a class="btn" href="#shop">Shop Now →</a></div>
+  <div class="hero-art" aria-label="Seasonal sticker illustrations"><span class="spark s1">✦</span><span class="spark s2">✧</span><span class="spark s3">✦</span><span class="sticker big tree">🎄</span><span class="sticker big pumpkin">🎃</span><span class="sticker big egg">🥚</span><span class="sticker big heart">💗</span></div>
+ </div></div>
+ <div class="benefits">
+  <div class="benefit"><b>🎁</b>Perfect for Gifting</div><div class="benefit"><b>🚚</b>Fast UK Delivery</div><div class="benefit"><b>♡</b>Secure Checkout</div><div class="benefit"><b>♡</b>Small Business, Big Heart</div>
+ </div>
+ <section class="section" id="collections"><div class="section-title"><h2>Our Seasonal Collections</h2><p>Little designs, lovely moments, all year round.</p></div>
+  <div class="collections">
+   <a class="collection christmas" href="#shop" onclick="setFilter('Christmas')"><div class="art">🎄🎁</div><div><h3>Christmas</h3><p>Sparkle and spread joy!</p><span class="mini">Shop Now →</span></div></a>
+   <a class="collection halloween" href="#shop" onclick="setFilter('Halloween')"><div class="art">🎃🦇</div><div><h3>Halloween</h3><p>Trick or treat!</p><span class="mini">Shop Now →</span></div></a>
+   <a class="collection easter" href="#shop" onclick="setFilter('Easter')"><div class="art">🥚🌷</div><div><h3>Easter</h3><p>Welcome spring!</p><span class="mini">Shop Now →</span></div></a>
+   <a class="collection valentine" href="#shop" onclick="setFilter('Valentine’s Day')"><div class="art">💌💗</div><div><h3>Valentine's Day</h3><p>Share the love!</p><span class="mini">Shop Now →</span></div></a>
+  </div>
+ </section>
+ <div class="promo"><h2>Small Stickers. Big Happiness.</h2><p>Make every season a little more special. <span style="color:#e85e83">♡</span></p></div>
+</section>
+
+<section id="shop" class="section">
+ <div class="page-head"><div class="eyebrow">Find your favourite seasonal designs</div><h1>Shop Our Stickers</h1><p>Thoughtful little details for every celebration.</p></div>
+ <div class="shop-layout">
+  <aside class="sidebar"><h3>Categories</h3><button class="filter" onclick="setFilter('All')">✦ All Products</button><button class="filter" onclick="setFilter('Christmas')">🌲 Christmas</button><button class="filter" onclick="setFilter('Halloween')">🎃 Halloween</button><button class="filter" onclick="setFilter('Easter')">🌷 Easter</button><button class="filter" onclick="setFilter('Valentine’s Day')">💗 Valentine's Day</button></aside>
+  <div class="products" id="products">
+   <article class="product" data-category="Christmas"><div class="product-art">🎅🏻 🎄 🍪 🎁 ❄️</div><h3>Christmas Sticker Sheet</h3><div class="price">£2.99</div><button class="btn" onclick="addCart()">Add to Cart</button></article>
+   <article class="product" data-category="Halloween"><div class="product-art">🎃 🦇 🐈‍⬛ 🕸️ 🏚️</div><h3>Halloween Sticker Sheet</h3><div class="price">£2.99</div><button class="btn" onclick="addCart()">Add to Cart</button></article>
+   <article class="product" data-category="Easter"><div class="product-art">🥚 🌷 🌼 🎀 🦋</div><h3>Easter Sticker Sheet</h3><div class="price">£2.99</div><button class="btn" onclick="addCart()">Add to Cart</button></article>
+   <article class="product" data-category="Valentine’s Day"><div class="product-art">💗 💌 🌹 🎀 🍫</div><h3>Valentine's Sticker Sheet</h3><div class="price">£2.99</div><button class="btn" onclick="addCart()">Add to Cart</button></article>
+   <article class="product" data-category="Bundle"><div class="product-art">🎄 🎃 🥚 💗</div><h3>Seasonal Bundle</h3><div class="price">£7.99</div><button class="btn" onclick="addCart()">Add to Cart</button></article>
+   <article class="product" data-category="Bundle"><div class="product-art">🎀 ⭐ 💌 🌼</div><h3>Mystery Pack</h3><div class="price">£5.99</div><button class="btn" onclick="addCart()">Add to Cart</button></article>
+  </div>
+ </div>
+</section>
+
+<section id="about" class="section">
+ <div class="page-head"><h1>About Stick & Season</h1><p>A small sticker shop with a big dream!</p></div>
+ <div class="about-grid">
+  <div class="about-copy"><p>At Stick & Season, we believe that little details can make life brighter.</p><p>Our brand was created from a love of creativity, colourful designs and seasonal celebrations. We offer a variety of fun and stylish stickers inspired by special occasions throughout the year.</p><p>From Christmas and Halloween to Easter and Valentine's Day, our collections are designed to bring joy, creativity and a touch of seasonal magic to your everyday life — all year round.</p><p>Whether you are decorating your journal, personal belongings or gifts, we hope our stickers make every moment more special.</p></div>
+  <div class="about-photo" aria-label="Decorative sticker and stationery display"><span>💌</span><span>🌷</span><span>🎀</span><span>⭐</span><span>📒</span><span>💗</span></div>
+ </div>
+ <div class="mission"><h2 style="color:var(--green)">Our Mission</h2><p>To make everyday moments more colourful and memorable through creative seasonal stickers.</p></div>
+</section>
+
+<section id="delivery" class="section">
+ <div class="page-head"><h1>Delivery Information</h1><p>Fast and reliable delivery across the UK!</p></div>
+ <div class="table-wrap"><table><thead><tr><th>Delivery Option</th><th>Estimated Delivery</th><th>Price</th></tr></thead><tbody>
+ <tr><td>Standard UK Delivery</td><td>3–5 working days</td><td>£1.50</td></tr><tr><td>First Class Delivery</td><td>1–2 working days</td><td>£2.99</td></tr><tr><td>Free Delivery</td><td>3–5 working days</td><td>Orders over £15</td></tr>
+ </tbody></table></div>
+ <div class="delivery-icons"><div><b>🚚</b>Track Your Order</div><div><b>📦</b>Careful Packaging</div><div><b>♡</b>Hassle-Free Returns</div></div>
+ <div class="mission"><h3>Our Delivery Promise</h3><p>Orders are carefully packed. Delivery times are estimates and may vary during busy seasonal periods. If you have any questions about an order, please contact us.</p><a class="btn" href="#contact">Contact Us →</a></div>
+</section>
+
+<section id="contact" class="section">
+ <div class="page-head"><h1>Contact Us</h1><p>We'd love to hear from you!</p></div>
+ <div class="contact-grid">
+  <div class="panel"><h3>Send us a message</h3><form id="contactForm"><input required placeholder="Name *" aria-label="Name"><input type="email" required placeholder="Email *" aria-label="Email"><input required placeholder="Subject *" aria-label="Subject"><textarea required placeholder="Message *" aria-label="Message"></textarea><button class="btn" type="submit">Send Message</button></form></div>
+  <div class="panel"><h3>Get in touch</h3><p>♡ <b>Email</b></p><p>hello@stickandseason.co.uk</p><p>♡ <b>Follow Us</b></p><p>Instagram · TikTok · Pinterest</p><small style="color:var(--muted)">Social links and business email to be connected before launch.</small></div>
+  <div class="panel map-panel"><h3>Find Us</h3><iframe class="map" title="Map showing Huddersfield, UK" loading="lazy" src="https://www.google.com/maps?q=Huddersfield%2C%20West%20Yorkshire%2C%20UK&output=embed"></iframe><small style="color:var(--muted)">Huddersfield is shown as a location reference, not a confirmed retail shop address.</small></div>
+ </div>
+</section>
+</main>
+
+<footer><div class="wrap">
+ <div class="footer-main"><div class="footer-logo">🌈 Stick <span style="color:var(--hot)">&</span><br>Season ⭐</div>
+ <div><h3 style="color:var(--green);text-align:center">Join our sticker club!</h3><p style="text-align:center;margin-top:-8px">Get 10% off your first order.</p><form class="subscribe" id="subscribeForm"><input type="email" required placeholder="Your email address" aria-label="Your email address"><button class="btn" type="submit">Subscribe</button></form></div>
+ <div style="text-align:center;font-size:22px">◎　♪　℗</div></div>
+ <div class="footer-links"><a href="#home">Home</a><a href="#shop">Shop</a><a href="#collections">Collections</a><a href="#about">About Us</a><a href="#delivery">Delivery</a><a href="#contact">Contact</a></div>
+ <div class="copy">© 2026 Stick & Season. All rights reserved. · Student website concept</div>
+</div></footer>
+<div class="notice" id="notice" role="status"></div>
+<script>
+let cart=0, currentFilter='All';
+function addCart(){cart++;document.getElementById('cartCount').textContent=cart;showNotice('Added to your demo basket!')}
+function showNotice(t){let n=document.getElementById('notice');n.textContent=t;n.style.display='block';setTimeout(()=>n.style.display='none',2400)}
+function setFilter(category){currentFilter=category;document.querySelectorAll('.product').forEach(p=>{p.style.display=(category==='All'||p.dataset.category===category||(category==='All'&&p.dataset.category==='Bundle'))?'block':'none'});document.getElementById('shop').scrollIntoView({behavior:'smooth'})}
+document.getElementById('menu').addEventListener('click',()=>document.getElementById('nav').classList.toggle('open'));
+document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('nav').classList.remove('open')));
+document.getElementById('contactForm').addEventListener('submit',e=>{e.preventDefault();showNotice('Thank you! Demo form submitted. Connect an email service before launch.');e.target.reset()});
+document.getElementById('subscribeForm').addEventListener('submit',e=>{e.preventDefault();showNotice('Thanks for joining! Connect an email marketing service before launch.');e.target.reset()});
+</script>
+</body></html>
